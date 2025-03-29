@@ -9,3 +9,4 @@ Todo:
 - Add boilerplates for vue, react etc
 - Provide app publish option via custom URL or domain
 - Try to add github copilot like something
+- Embed code/output share
